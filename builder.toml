@@ -5,8 +5,8 @@ uri = 'docker://docker.io/paketocommunity/ubi-java-buildpack:0.1.1'
 version = '0.1.1'
 
 [[buildpacks]]
-uri = 'docker://docker.io/paketobuildpacks/quarkus:0.10.4'
-version = '0.10.4'
+uri = 'docker://docker.io/paketobuildpacks/quarkus:0.10.5'
+version = '0.10.5'
 
 [[buildpacks]]
 uri = 'docker://docker.io/paketobuildpacks/java:22.11.0'
@@ -30,7 +30,7 @@ version = '0.1.1'
 
 [[order.group]]
 id = 'paketo-buildpacks/quarkus'
-version = '0.10.4'
+version = '0.10.5'
 optional = true
 
 [[order.group]]
@@ -54,8 +54,8 @@ version = '0.2.0'
 
 [[extensions]]
 id = 'paketo-buildpacks/ubi-nodejs-extension'
-uri = 'docker://docker.io/paketobuildpacks/ubi-nodejs-extension:1.6.50'
-version = '1.6.50'
+uri = 'docker://docker.io/paketobuildpacks/ubi-nodejs-extension:1.6.51'
+version = '1.6.51'
 
 [[order-extensions]]
 [[order-extensions.group]]
@@ -64,7 +64,7 @@ version = '0.2.0'
 
 [[order-extensions.group]]
 id = 'paketo-buildpacks/ubi-nodejs-extension'
-version = '1.6.50'
+version = '1.6.51'
 
 [build]
 image = 'docker.io/paketobuildpacks/build-ubi8-base:0.0.331'

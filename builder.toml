@@ -9,12 +9,12 @@ uri = 'docker://docker.io/paketobuildpacks/quarkus:0.10.5'
 version = '0.10.5'
 
 [[buildpacks]]
-uri = 'docker://docker.io/paketobuildpacks/java:22.11.0'
-version = '22.11.0'
+uri = 'docker://docker.io/paketobuildpacks/java:22.12.0'
+version = '22.12.0'
 
 [[buildpacks]]
-uri = 'docker://docker.io/paketobuildpacks/nodejs:10.18.0'
-version = '10.18.0'
+uri = 'docker://docker.io/paketobuildpacks/nodejs:10.18.1'
+version = '10.18.1'
 
 [[buildpacks]]
 uri = 'docker://docker.io/paketobuildpacks/procfile:5.15.10'
@@ -35,12 +35,12 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/java'
-version = '22.11.0'
+version = '22.12.0'
 
 [[order]]
 [[order.group]]
 id = 'paketo-buildpacks/nodejs'
-version = '10.18.0'
+version = '10.18.1'
 
 [[order]]
 [[order.group]]
@@ -67,7 +67,7 @@ id = 'paketo-buildpacks/ubi-nodejs-extension'
 version = '1.6.51'
 
 [build]
-image = 'docker.io/paketobuildpacks/build-ubi8-base:0.0.334'
+image = 'docker.io/paketobuildpacks/build-ubi8-base:0.0.335'
 
 [run]
 [[run.images]]

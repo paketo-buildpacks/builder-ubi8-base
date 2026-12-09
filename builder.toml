@@ -54,8 +54,8 @@ version = '0.2.0'
 
 [[extensions]]
 id = 'paketo-buildpacks/ubi-nodejs-extension'
-uri = 'docker://docker.io/paketobuildpacks/ubi-nodejs-extension:1.6.51'
-version = '1.6.51'
+uri = 'docker://docker.io/paketobuildpacks/ubi-nodejs-extension:1.7.0'
+version = '1.7.0'
 
 [[order-extensions]]
 [[order-extensions.group]]
@@ -64,10 +64,10 @@ version = '0.2.0'
 
 [[order-extensions.group]]
 id = 'paketo-buildpacks/ubi-nodejs-extension'
-version = '1.6.51'
+version = '1.7.0'
 
 [build]
-image = 'docker.io/paketobuildpacks/build-ubi8-base:0.0.337'
+image = 'docker.io/paketobuildpacks/build-ubi8-base:0.0.338'
 
 [run]
 [[run.images]]

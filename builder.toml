@@ -9,7 +9,7 @@ uri = 'docker://docker.io/paketobuildpacks/quarkus:0.10.5'
 version = '0.10.5'
 
 [[buildpacks]]
-uri = 'docker://docker.io/paketobuildpacks/java:23.0.0'
+uri = 'docker://docker.io/paketobuildpacks/java:22.13.0'
 version = '23.0.0'
 
 [[buildpacks]]

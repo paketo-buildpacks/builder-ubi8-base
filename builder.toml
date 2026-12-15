@@ -35,7 +35,7 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/java'
-version = '23.0.0'
+version = '22.13.0'
 
 [[order]]
 [[order.group]]

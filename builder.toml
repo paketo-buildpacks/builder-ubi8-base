@@ -9,12 +9,12 @@ uri = 'docker://docker.io/paketobuildpacks/quarkus:0.10.6'
 version = '0.10.6'
 
 [[buildpacks]]
-uri = 'docker://docker.io/paketobuildpacks/java:25.0.0'
-version = '25.0.0'
+uri = 'docker://docker.io/paketobuildpacks/java:25.1.0'
+version = '25.1.0'
 
 [[buildpacks]]
-uri = 'docker://docker.io/paketobuildpacks/nodejs:11.2.0'
-version = '11.2.0'
+uri = 'docker://docker.io/paketobuildpacks/nodejs:11.2.1'
+version = '11.2.1'
 
 [[buildpacks]]
 uri = 'docker://docker.io/paketobuildpacks/procfile:5.15.10'
@@ -35,12 +35,12 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/java'
-version = '25.0.0'
+version = '25.1.0'
 
 [[order]]
 [[order.group]]
 id = 'paketo-buildpacks/nodejs'
-version = '11.2.0'
+version = '11.2.1'
 
 [[order]]
 [[order.group]]
